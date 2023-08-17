@@ -5,7 +5,7 @@
 Bibliographic references should be accurate, complete, and attractive, but not
 too long.  Misciting prior work is a falsehood, and we try to always avoid falsehoods in papers. 
 
-Bibtex entries taken from websites like the ACM digital library often require
+Bibtex entries taken from websites like the ACM digital library or DBLP often require
 multiple changes.  You must always look at and modify them.
 
 ## Running example
