@@ -91,8 +91,8 @@ It is _virtually never acceptable_ to replace the conference name with just its 
 _Note specifically about FSE versus ESEC/FSE_: in even years, the conference name is 'Symposium on the Foundations of Software Engineering' and its acronym is 'FSE'. In odd years, its name is the 'Joint Meeting of the European Software Engineering Conference and the Symposium on the Foundations of Software Engineering' and the corresponding acronym is 'ESEC/FSE'.  Sometimes it will be listed as 'Joint meeting of the IEEE ... and the ACM SIGSOFT Symposium on...' In any case, our example bib from the ACM DL above incorrectly names the actual conference.
 
 _Illustration._
-To return to our running example, we typically would remove the DOI, publisher, and
-address (they are not incorrect, but typically extraneous [Zack's side comment - I have had a reviewer complain about DOIs in a paper] [Claire's side reply: that's super weird.]). 
+To return to our running example, we typically would remove the publisher, and
+address (they are not incorrect, but typically extraneous [Zack's side comment - I have had a reviewer complain about DOIs in a paper] [Claire's side reply: that's super weird.]). [Kush's comment - FSE now requires DOI].
 Some people include keywords or even the abstract; both are optional but 
 sometimes nice to have as you end up with long .bib files and want to search for something.  
 
